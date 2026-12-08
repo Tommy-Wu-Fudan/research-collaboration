@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title description">
+  <title id="title">The research handoff</title>
+  <desc id="description">The investigator sets the question and approves the scope. The web reviewer sends a task to the local executor. The executor returns stage results and checks. The web reviewer issues a decision: go, revise, compare, hold, or stop. Any next task must remain within the approved scope.</desc>
+  <defs>
+    <pattern id="ticks" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 0h3" stroke="#d2e2d6" stroke-opacity=".24"/>
+    </pattern>
+  </defs>
+
+  <!-- The review and execution panels share an explicit artifact exchange. -->
+  <rect width="960" height="560" rx="20" fill="#112a2f"/>
+  <path d="M690 0h250q20 0 20 20v62H690z" fill="url(#ticks)"/>
+  <g fill="#f5f6e9" font-family="Arial, Helvetica, sans-serif">
+    <text x="32" y="59" font-size="42" font-weight="700" letter-spacing="-1.9">The research handoff</text>
+  </g>
+
+  <!-- Investigator scope is physically above both roles. -->
+  <rect x="32" y="83" width="896" height="62" rx="11" fill="#244347"/>
+  <g transform="translate(51 96)" fill="none" stroke="#f8cd86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="14" cy="9" r="5"/>
+    <path d="M4 29v-3a10 10 0 0 1 15-8"/>
+    <path d="m25 14 7 3v5c0 5-3 8-7 10-4-2-7-5-7-10v-5z"/>
+    <path d="m22 22 2 2 4-5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="101" y="121" font-size="22" font-weight="700" fill="#f5f6e9">Investigator</text>
+    <path d="M250 101v26" stroke="#72878a"/>
+    <text x="271" y="120" font-size="19" fill="#e0e9e2">Sets the question, approves the scope and owns major decisions.</text>
+  </g>
+  <g stroke="#728b89" stroke-width="1.6" fill="none">
+    <path d="M480 145v10M175 175v-13a6 6 0 0 1 6-6h598a6 6 0 0 1 6 6v13"/>
+  </g>
+
+  <rect x="32" y="175" width="288" height="173" rx="13" fill="#eeefdf"/>
+  <rect x="640" y="175" width="288" height="173" rx="13" fill="#c3e3d6"/>
+
+  <!-- Original manuscript and magnifier icon. -->
+  <g transform="translate(51 192)" stroke="#305456" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M4 10h26v30H4z" fill="#c7d5c5"/>
+    <path d="M10 3h18l8 8v22H10z" fill="#f9f8ee"/><path d="M28 3v9h8M15 16h13m-13 5h8"/>
+    <circle cx="34" cy="29" r="8" fill="#f8d6a2"/><path d="m40 35 6 6"/>
+  </g>
+  <!-- Original terminal and database icon. -->
+  <g transform="translate(659 192)" stroke="#265457" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <rect x="3" y="4" width="37" height="30" rx="3" fill="#f1f3df"/>
+    <path d="M3 11h37m-29 6 4 4-4 4m8 0h5"/>
+    <path d="M30 26v11c0 5 17 5 17 0V26" fill="#9bc8b8"/><ellipse cx="38.5" cy="26" rx="8.5" ry="3.8" fill="#c7ebd9"/>
+    <path d="M30 31c0 4 17 4 17 0"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#162f32">
+    <text x="51" y="269" font-size="28" font-weight="700" letter-spacing="-.8">Web reviewer</text>
+    <text x="659" y="269" font-size="28" font-weight="700" letter-spacing="-.8">Local executor</text>
+    <g font-size="18">
+      <text x="51" y="300">Design the study.</text>
+      <text x="51" y="326">Review the evidence.</text>
+      <text x="659" y="300">Run the approved task.</text>
+      <text x="659" y="326">Verify counts and outputs.</text>
+    </g>
+  </g>
+
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" fill="#dbefb4">
+    <text x="480" y="201" font-size="19" text-anchor="middle">TASK</text>
+  </g>
+  <g stroke="#c7e79c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M321 220h315m-10-7 11 7-11 7"/>
+    <circle cx="322" cy="220" r="3" fill="#c7e79c" stroke="none"/>
+  </g>
+  <text x="480" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#dae5de">Plan + acceptance criteria</text>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" fill="#9ee0d7">
+    <text x="480" y="285" font-size="19" text-anchor="middle">RESULTS_STAGE</text>
+  </g>
+  <g stroke="#8cd0c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M638 303H324m10-7-11 7 11 7"/>
+    <circle cx="638" cy="303" r="3" fill="#8cd0c9" stroke="none"/>
+  </g>
+  <text x="480" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#dae5de">Results + quality checks</text>
+
+  <path d="M175 348v25m-6-8 6 9 6-9" stroke="#f8cd86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="32" y="378" width="896" height="150" rx="13" fill="#19353a" stroke="#496366"/>
+  <g transform="translate(49 395)" fill="none" stroke="#f8cd86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 4h8v6H3zM18 1h7v5h-7zM18 12h7v5h-7zM11 7h4V3.5h3m-3 3.5v7.5h3"/>
+  </g>
+  <text x="89" y="411" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" fill="#f6d197">DECISION</text>
+  <g transform="translate(606 397)" stroke="#eaca97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M3 14h11a5 5 0 0 0 0-10H7m3-3L6 4l4 3"/>
+  </g>
+  <text x="902" y="411" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#e1e7dc">Next task within approved scope</text>
+  <path d="M51 426h858" stroke="#496366"/>
+  <g stroke="#496366"><path d="M204 441v68m180-68v68m181-68v68m178-68v68"/></g>
+  <g stroke="#f6d197" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(53 447)"><circle cx="11" cy="11" r="9"/><path d="m6 11 4 4 6-8"/></g>
+    <g transform="translate(228 447)"><path d="m3 16 1 5 5-1L21 8l-6-6zM13 4l6 6"/></g>
+    <g transform="translate(406 447)"><path d="M2 6h17m-4-4 4 4-4 4m4 6H2m4-4-4 4 4 4"/></g>
+    <g transform="translate(586 447)"><rect x="2" y="2" width="18" height="18" rx="3"/><path d="M8 7v8m6-8v8"/></g>
+    <g transform="translate(766 447)"><path d="M7 2h8l5 5v8l-5 5H7l-5-5V7zM7 11h8"/></g>
+  </g>
+  <g fill="#f7f6e9" font-family="Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700">
+    <text x="86" y="463">GO</text><text x="261" y="463">REVISE</text><text x="439" y="463">COMPARE</text><text x="619" y="463">HOLD</text><text x="799" y="463">STOP</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#d2dfd7">
+    <text x="53" y="495">Advance</text><text x="228" y="495">Correct an issue</text><text x="406" y="495">Test alternatives</text><text x="586" y="495">Await evidence</text><text x="766" y="495">End this branch</text>
+  </g>
+</svg>

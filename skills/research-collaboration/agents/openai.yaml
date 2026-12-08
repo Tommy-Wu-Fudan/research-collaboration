@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Collaboration"
+  short_description: "Coordinate research tasks, evidence packets, and reviews"
+  default_prompt: "Use $research-collaboration to prepare the next handoff for this research project."

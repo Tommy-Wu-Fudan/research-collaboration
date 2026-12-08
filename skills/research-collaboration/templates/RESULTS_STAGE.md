@@ -1,0 +1,50 @@
+---
+workflow_version: "1.1"
+document_type: RESULTS_STAGE
+document_status: TEMPLATE
+project_id: null
+protocol_revision: null
+stage_id: null
+task_id: null
+run_id: null
+source_run_id: null
+created_at: null
+execution_status: UNKNOWN
+scientific_review_status: NOT_REVIEWED
+human_approval_status: PENDING
+approval_record: null
+---
+
+# Stage results
+
+## What actually ran?
+
+Repeat the task identifiers and enter a new run ID. Record the scientific question, executed command or script revision, input versions, parameters, compute environment and job receipt as appropriate. Note deviations from the task, their timing and any affected outputs.
+
+## Sample flow or evidence coverage
+
+| Step | Unit and denominator | Observed count or coverage | Exclusion, missingness or limitation |
+| --- | --- | --- | --- |
+| | | | |
+
+For a non-participant study, report the relevant documents, specimens, partitions or other units. Record the outcome count and observation window when relevant.
+
+## Outputs and verification
+
+| Deliverable or source alias | Expected | Observed | Check performed and result |
+| --- | --- | --- | --- |
+| | | | |
+
+Identify source tables or calculation locations. Report failed checks, unobserved files and unchecked outputs. When disclosing a packet, substitute project-approved aliases for restricted paths.
+
+## Scientific findings
+
+| Comparison and measure | Estimate or result | Uncertainty, unit and denominator | Evidence location |
+| --- | --- | --- | --- |
+| | | | |
+
+Report null findings and non-estimable quantities with reasons. Distinguish observations from interpretation. If execution failed, describe the verified partial outputs, failure evidence and impact on the task.
+
+## Review request
+
+State the specific question for the reviewer, the material they may inspect and the limits of that evidence. Give the disclosure authorization and record actual transmission separately. Keep any scientific decision in a linked decision record.
