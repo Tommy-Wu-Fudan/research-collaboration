@@ -1,0 +1,46 @@
+---
+name: scientific-figure-workflow
+description: Design, produce, or revise scientific figures from verified results. Use for a manuscript figure, workflow or mechanism diagram, graphical abstract, or review of an existing figure when the reader's claim, source data, visual encoding, and editable delivery must agree.
+---
+
+# Scientific Figure Workflow
+
+Start with the sentence the reader should be able to defend after seeing the figure. Identify the intended reader, publication width, deliverable, and source material. Follow the requested endpoint: a design-only request ends with a panel plan; a production request includes the source and the rendered figure.
+
+## Choose a panel and an evidence source
+
+| Panel | Collect before drawing | Verification that matters |
+| --- | --- | --- |
+| Quantitative | Unit of observation, analysis set, numerator and denominator or estimand, units, uncertainty, source table and run | Match each displayed mark and label to its source. Recheck the scale, interval limits, missing values, and the meaning of the reference line. |
+| Process or mechanism | Named entities, direction of each connection, meaning of its arrow and source of the relationship | Trace the reading order. Distinguish the steps actually performed from proposed steps; distinguish an observed association from a mechanistic hypothesis in both the diagram and its legend. |
+| Mixed graphical abstract | A plan that identifies quantitative panels, evidence-bearing arrows, and illustrative assets | Generate numbers and positions from authorized results; keep illustrative elements separable so an icon revision cannot alter an estimate or imply fresh evidence. |
+
+Reuse an approved design when the comparison and reading task still fit. If studying a reference figure, record the specific feature worth borrowing, the element to replace, and the scientific reason. Bring your own data, labels, ordering, and statistics. Check the provenance and applicable terms before reusing third-party assets.
+
+## Produce a figure somebody else can check
+
+1. **Map the evidence.** Give each panel a short specification such as `B | coverage | eligible participants at each site | paired / eligible | aggregate.csv, columns site/paired/eligible | horizontal percentage scale`. For a diagram write `source node | verb | destination | evidence or hypothesis`. Mark any detail that its source cannot establish.
+2. **Render from the approved inputs.** Keep the data-to-mark code and the editable master. Replace all demonstration values, annotations, group labels and panel letters. Recalculate or trace significance symbols and pooled effects to authorized results if displayed. Preserve unavailable estimates with their meaning. For interval plots, the optional [CSV preflight](scripts/check_intervals.py) detects reversed limits and a mismatched no-effect value on the stated effect scale. Run it on a plotting-table export before drawing; compare the exported figure back to the model output separately.
+3. **Review at two sizes.** At the intended publication width, read the figure and legend without zooming. Check which group, comparison, direction and uncertainty the reader can discern. Zoom in on dense areas for clipped intervals, overprinted text, obscured marks and intersections. Make each revision specific: name the panel, observed defect, intended change, and elements the revision must preserve.
+4. **Verify the deliverable.** Record which values and coordinates were checked, which rendered file was inspected, at what width, and in which application. When editable delivery is requested, open a copy in the intended editor, select and change a representative label and mark, save, and reopen. Record raster or outline exceptions and font substitutions. A successful SVG parse establishes structure; editor behavior requires the editor check.
+
+### Check an interval table
+
+From this skill's folder, run the following on a UTF-8 CSV with columns `label,estimate,lower,upper`. It illustrates raw, nonnegative ratio measures such as hazard ratios displayed on a logarithmic axis.
+
+```sh
+python scripts/check_intervals.py intervals.csv --effect-scale ratio --displayed-null 1 --axis log
+```
+
+Use `difference` or `log-ratio` with a linear axis and a displayed null of 0 for differences or already logarithmized ratios. Where the method allows a zero boundary for a raw ratio, it can appear on a linear axis. Supply optional columns `status,reason` to retain a `not_estimable` row with three empty numeric fields and its reason. The checker reports a reversed interval without rewriting the table. Inspect the actual export to verify the line, point, limits and any annotation.
+
+## Return the figure
+
+Deliver the source table or approved alias, generating code or design master, figure, and a short verification note. State the supported claim, the source/run, checks completed, any blocked checks, and unresolved limits. In a research handoff, place those items alongside the corresponding `RESULTS_STAGE` run so a reviewer can locate the evidence. Keep restricted data inside its approved environment.
+
+```text
+$scientific-figure-workflow
+Revise [figure] for [reader and final width]. The result source is [table/run].
+Keep [approved comparison and labels]. Check [specific suspected defect].
+Return the source, the figure, and what you verified at publication size.
+```

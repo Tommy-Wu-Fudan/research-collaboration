@@ -1,8 +1,8 @@
 # Research Collaboration
 
-An Agent Skill for researchers who design a study with ChatGPT, run the analysis with Codex, and bring the evidence back for review. Each handoff records the question, the scope the researcher approved, and the exact run behind the result.
+Two independently installable Agent Skills for researchers who plan a study with ChatGPT, run the analysis with Codex, and bring the evidence back for review. **Research Collaboration** connects a question to the task, approval, and run behind the result. **Scientific Figure Workflow** connects a plotted mark or diagram arrow to the evidence that supports it.
 
-[Install the skill](#install) · [Start a study](#start-a-study) · [Try the worked example](examples/denominator-audit/README.md) · [Copy a prompt](skills/research-collaboration/references/research-prompts.md)
+[Install a skill](#install) · [Start a study](#start-a-study) · [Review a figure](#review-a-figure) · [Copy a prompt](skills/research-collaboration/references/research-prompts.md) · [Version notes](CHANGELOG.md)
 
 [![A researcher authorizes the scope. A web reviewer writes a task, a local analyst returns checked results, and a review decision guides the next task.](assets/workflow.png)](assets/workflow.svg)
 
@@ -14,13 +14,25 @@ The example uses two rows of synthetic data. You can inspect the original calcul
 
 ## Install
 
-From the folder for your study, run the following command. The skills CLI requires Node.js 22.20 or later. [CLI installation reference](https://github.com/vercel-labs/skills#install-a-skill).
+From the folder for your study, run the command for the skill you need. Run both to use them together. The skills CLI requires Node.js 22.20 or later. [CLI installation reference](https://github.com/vercel-labs/skills#install-a-skill).
 
 ```sh
 npx skills add Tommy-Wu-Fudan/research-collaboration --skill research-collaboration -a codex
 ```
 
-For a manual install, download the repository and copy the entire [research-collaboration skill directory](skills/research-collaboration) to `.agents/skills/research-collaboration/` inside your study project. Preserve its `references`, `templates`, and `agents` directories. In Codex, invoke `$research-collaboration`. [Codex skill documentation](https://developers.openai.com/codex/skills/).
+```sh
+npx skills add Tommy-Wu-Fudan/research-collaboration --skill scientific-figure-workflow -a codex
+```
+
+For a manual install, copy the entire chosen folder from [skills](skills) into `.agents/skills/` inside your study project. Preserve the subdirectories. In Codex, invoke `$research-collaboration` or `$scientific-figure-workflow`. [Codex skill documentation](https://developers.openai.com/codex/skills/).
+
+## Review a figure
+
+A figure can be numerically correct and still answer the wrong question. The synthetic study below has two distinct denominators: **145/200** describes measurement coverage, while **11/145** describes events among paired participants. The coverage chart makes the first quantity visible and supplies the input table and plotting script for an independent check.
+
+![Paired measurement coverage at two synthetic sites and across all eligible participants.](examples/denominator-audit/coverage.svg)
+
+Ask Codex: `$scientific-figure-workflow Check this figure against its source table. Name the denominator for each bar, verify its endpoint and label, then inspect readability at the intended width.` The same skill supports diagram and graphical-abstract reviews, including checks on arrow direction, evidence status, and editable output. [Reproduce the coverage figure](examples/denominator-audit/README.md#hand-off-a-figure-for-review) · [Read the figure skill](skills/scientific-figure-workflow/SKILL.md).
 
 ## Start a study
 

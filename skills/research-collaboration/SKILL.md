@@ -24,6 +24,8 @@ For a supervisor discussion, a protocol revision, a local or cluster task, or a 
 
 ## Close the handoff
 
+When a stage delivers a figure, record its panel-level claim, source run or table, final width, and checks in RESULTS_STAGE. If the separate `scientific-figure-workflow` skill is available, use it to design or revise the figure. The collaboration handoff can also accept a figure produced by the researcher's existing plotting workflow.
+
 Record execution, scientific review and human authorization separately. A successful program exit needs output checks. Agreement between reviewers needs a source or calculation before it can count as an independent check.
 
 Provide the next person with the files or approved excerpts, the project and run identifiers, and one instruction stating the next action and its endpoint. A web reviewer can assess the material actually supplied to their workspace. Either the researcher transfers the packet or an explicitly authorized tool delivers it. Report delivery and receipt only after observing them.

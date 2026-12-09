@@ -37,6 +37,8 @@ For a non-participant study, report the relevant documents, specimens, partition
 
 Identify source tables or calculation locations. Report failed checks, unobserved files and unchecked outputs. When disclosing a packet, substitute project-approved aliases for restricted paths.
 
+For a figure, record the panel, source run and columns, supported claim, and editable master or plotting script. Name the delivered artifact and final width. Record the data-to-mark check, the rendered-size inspection, and any edit/save/reopen test in the target editor separately. For a conceptual arrow, supply the relationship and its evidence status.
+
 ## Scientific findings
 
 | Comparison and measure | Estimate or result | Uncertainty, unit and denominator | Evidence location |

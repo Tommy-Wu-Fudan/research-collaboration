@@ -39,3 +39,19 @@ Every record below has `workflow_version: "1.1"`, `project_id: paired-audit`, `p
 | DECISION | `task_id: audit-02`, `decision_id: review-02`, `reviewed_run_id: run-02`, `decision: GO` | The reviewer independently sums 6 + 5 and 92 + 53. Accept the paired-set calculation and close this audit. |
 
 The final review records `execution_status: TECHNICALLY_COMPLETE`, `scientific_review_status: ACCEPTED`, `human_approval_status: NOT_REQUIRED_WITHIN_SCOPE` and `approval_record: demo-scope`. The **scope of acceptance** is the descriptive proportion for the paired set. The event count for the other 55 eligible participants is unknown. The full eligible population's event proportion therefore cannot be obtained from these data.
+
+## Hand off a figure for review
+
+The same table supports a second question. What share of eligible participants had both measurements? Every bar uses the paired count as its numerator and the eligible count as its denominator. The pooled bar uses the sums across the two disjoint sites.
+
+![Synthetic measurement coverage. Site A has 92 of 120 eligible participants with both measurements, Site B has 53 of 80, and the pooled group has 145 of 200.](coverage.svg)
+
+From the repository root, rebuild the figure with the Python standard library.
+
+```sh
+python examples/denominator-audit/plot_coverage.py
+```
+
+**What to hand over.** Include the [source CSV](aggregate.csv), [plotting script](plot_coverage.py), [SVG](coverage.svg), and the question above. To try another synthetic input, pass `--input` and a separate `--output` path. The figure's site counts and bar lengths update together.
+
+**What to check.** Recalculate each displayed fraction from the CSV. In the SVG, read the horizontal positions of the 0% and 100% ticks. The distance from zero to the end of each teal bar divided by that full span must equal its unrounded fraction. For the pooled bar, 145/200 places the endpoint at 72.5% of the scale. Reserve 11/145 for the paired group's event proportion. Record any data or layout change in the figure handoff and identify which checks it affects.

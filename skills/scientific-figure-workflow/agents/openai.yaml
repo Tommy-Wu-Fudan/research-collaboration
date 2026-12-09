@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Figure Workflow"
+  short_description: "Design and verify figures against the evidence"
+  default_prompt: "Use $scientific-figure-workflow to design or revise this figure and verify the claim against its source."

@@ -4,26 +4,28 @@ import csv
 from pathlib import Path
 
 
-def read_counts(path):
-    eligible = paired = events = 0
-    sites = set()
+def read_site_counts(path):
+    sites = {}
 
     with path.open(encoding="utf-8", newline="") as source:
         for row in csv.DictReader(source):
             site = row["site"]
             if not site or site in sites:
                 raise ValueError(f"Missing or repeated site label: {site!r}")
-            sites.add(site)
-
             site_eligible = int(row["eligible"])
             site_paired = int(row["paired"])
             site_events = int(row["paired_events"])
             if not 0 <= site_events <= site_paired <= site_eligible:
                 raise ValueError(f"Counts outside the nested populations at site {site}")
-            eligible += site_eligible
-            paired += site_paired
-            events += site_events
+            sites[site] = (site_eligible, site_paired, site_events)
+    return sites
 
+
+def read_counts(path):
+    sites = read_site_counts(path)
+    eligible = sum(row[0] for row in sites.values())
+    paired = sum(row[1] for row in sites.values())
+    events = sum(row[2] for row in sites.values())
     if paired == 0:
         raise ValueError("The paired set is empty")
     return eligible, paired, events
