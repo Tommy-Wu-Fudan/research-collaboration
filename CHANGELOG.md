@@ -1,5 +1,24 @@
 # Version notes
 
+## 1.2.1 · 2026-12-11
+
+### Keep the chart and its text alternative in sync
+
+In 1.2.0, changing the input counts changed the bars and visible labels while the standalone SVG kept a generic description. The title and description were also concatenated into one accessible name. The [coverage example](examples/denominator-audit/README.md#hand-off-a-figure-for-review) now generates a distinct name and a data-derived description. Both README files supply their own image alternatives. The site table includes percentages alongside the counts.
+
+The [figure skill](skills/scientific-figure-workflow/SKILL.md) and [result handoff](skills/research-collaboration/templates/RESULTS_STAGE.md) now ask reviewers to check the file and the embedding page. This update draws on two sources inspected at fixed revisions.
+
+- The [W3C WAI complex image tutorial](https://github.com/w3c/wai-tutorials/blob/ef7a612c0014bd1514bcd7e1d8d5f02fa5ed43d7/content/images/complex.md#L155-L179) pairs a short alternative with a visible, structured account of the data. We retained the table for row and column navigation.
+- The [Vega scenegraph implementation](https://github.com/vega/vega/blob/1a07d539998fda0622487a166f8d10a35fa28ce2/packages/vega-scenegraph/src/util/aria.js#L49-L76) takes accessible labels from descriptions supplied by the chart. We derive a single summary from the plotted rows in this small, static example. A dense figure would need a shorter summary and a separate table.
+
+### What the checks established
+
+- **Counts and geometry.** A synthetic input containing 0/5, 0/0 and 3/4 produced 0.00%, an explanation of the undefined percentage, and 75.00%. The pooled value was 3/9 (33.33%). Regression checks catch a stale description independently of a changed bar or visible label. Empty and repeated site labels are rejected after trimming whitespace.
+- **Browser delivery.** In Edge 158.0.4370.45, standalone and inline SVGs exposed distinct names and descriptions. External images in locally rendered Markdown exposed the host's alt text. The 680 by 241 pixel proof was visually inspected and matched the 1.2.0 image pixel for pixel. Screen-reader speech was not tested.
+- **Editor export.** Illustrator 29.8.10 preserved edits to a label and bar fill in a disposable SVG after reopening. That export lost the root title, description, role and both ARIA references. Check these after the last editor export and restore them against the final data if needed. The distributed SVG comes directly from the plotting script.
+
+Run `python -B -m unittest discover -s tests -v` from the repository root to replay the data and SVG checks. The browser and editor observations were separate checks.
+
 ## 1.2.0 · 2026-12-09
 
 ### Scientific figures join the research handoff

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="241" viewBox="0 0 680 241" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif" fill="#193340">
-<title id="title">Paired measurement coverage</title>
-<desc id="desc">The length of each bar shows the percentage of eligible participants with both measurements. Counts and percentages are printed beside each bar.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="241" viewBox="0 0 680 241" role="img" aria-labelledby="coverage-title" aria-describedby="coverage-description" font-family="Arial, Helvetica, sans-serif" fill="#193340">
+<title id="coverage-title">Paired measurement coverage</title>
+<desc id="coverage-description">Synthetic data. Each percentage gives the share of eligible participants with both measurements. Coverage for Site A was 76.67% (92 of 120). Coverage for Site B was 66.25% (53 of 80). Overall coverage was 72.50% (145 of 200).</desc>
 <rect width="680" height="241" fill="#ffffff"/>
 <text x="24" y="36" font-size="25" font-weight="bold">Paired measurement coverage</text>
 <text x="24" y="62" font-size="15">Synthetic example. Eligible participants with both measurements, by site and overall.</text>

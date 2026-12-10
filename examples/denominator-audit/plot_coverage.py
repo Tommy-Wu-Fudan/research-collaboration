@@ -7,22 +7,31 @@ from xml.sax.saxutils import escape
 from check import read_site_counts
 
 
+def describe_coverage(label, eligible, paired):
+    subject = "Overall coverage" if label == "All sites" else f"Coverage for {label}"
+    if not eligible:
+        return f"{subject} is undefined because no participants were eligible (0 of 0)."
+    return f"{subject} was {paired / eligible:.2%} ({paired} of {eligible})."
+
+
 def coverage_svg(sites):
     if not sites:
         raise ValueError("At least one site is required")
     rows = [(f"Site {name}", eligible, paired) for name, (eligible, paired, _) in sites.items()]
     rows.append(("All sites", sum(row[1] for row in rows), sum(row[2] for row in rows)))
+    description = "Synthetic data. Each percentage gives the share of eligible participants with both measurements. "
+    description += " ".join(describe_coverage(*row) for row in rows)
 
     plot_left, plot_width = 128, 288
     first_row, row_step = 136, 39
     height = first_row + (len(rows) - 1) * row_step + 27
     svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="680" height="{height}" '
-        f'viewBox="0 0 680 {height}" role="img" aria-labelledby="title desc" '
+        f'viewBox="0 0 680 {height}" role="img" aria-labelledby="coverage-title" '
+        'aria-describedby="coverage-description" '
         'font-family="Arial, Helvetica, sans-serif" fill="#193340">',
-        '<title id="title">Paired measurement coverage</title>',
-        '<desc id="desc">The length of each bar shows the percentage of eligible participants '
-        'with both measurements. Counts and percentages are printed beside each bar.</desc>',
+        '<title id="coverage-title">Paired measurement coverage</title>',
+        f'<desc id="coverage-description">{escape(description)}</desc>',
         f'<rect width="680" height="{height}" fill="#ffffff"/>',
         '<text x="24" y="36" font-size="25" font-weight="bold">Paired measurement coverage</text>',
         '<text x="24" y="62" font-size="15">Synthetic example. Eligible participants with both measurements, by site and overall.</text>',

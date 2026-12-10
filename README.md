@@ -30,7 +30,7 @@ For a manual install, copy the entire chosen folder from [skills](skills) into `
 
 A figure can be numerically correct and still answer the wrong question. The synthetic study below has two distinct denominators: **145/200** describes measurement coverage, while **11/145** describes events among paired participants. The coverage chart makes the first quantity visible and supplies the input table and plotting script for an independent check.
 
-![Paired measurement coverage at two synthetic sites and across all eligible participants.](examples/denominator-audit/coverage.svg)
+![Paired measurement coverage was 76.67% at Site A (92 of 120), 66.25% at Site B (53 of 80), and 72.50% overall (145 of 200).](examples/denominator-audit/coverage.svg)
 
 Ask Codex: `$scientific-figure-workflow Check this figure against its source table. Name the denominator for each bar, verify its endpoint and label, then inspect readability at the intended width.` The same skill supports diagram and graphical-abstract reviews, including checks on arrow direction, evidence status, and editable output. [Reproduce the coverage figure](examples/denominator-audit/README.md#hand-off-a-figure-for-review) · [Read the figure skill](skills/scientific-figure-workflow/SKILL.md).
 

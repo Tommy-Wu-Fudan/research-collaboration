@@ -12,11 +12,11 @@ python examples/denominator-audit/check.py
 
 The [script](check.py) reads the adjacent [synthetic aggregate](aggregate.csv) using the Python standard library. Each row is one distinct site. For this exercise the site populations are disjoint, and events in a fixed observation window are fully counted for paired participants.
 
-| Site | Eligible | Both measurements | Events among paired participants |
-| --- | ---: | ---: | ---: |
-| A | 120 | 92 | 6 |
-| B | 80 | 53 | 5 |
-| **Total** | **200** | **145** | **11** |
+| Site | Eligible | Both measurements | Measurement coverage | Events among paired participants |
+| --- | ---: | ---: | ---: | ---: |
+| A | 120 | 92 | 76.67% | 6 |
+| B | 80 | 53 | 66.25% | 5 |
+| **Total** | **200** | **145** | **72.50%** | **11** |
 
 ```text
 Eligible: 200; paired: 145; events in paired set: 11
@@ -44,7 +44,9 @@ The final review records `execution_status: TECHNICALLY_COMPLETE`, `scientific_r
 
 The same table supports a second question. What share of eligible participants had both measurements? Every bar uses the paired count as its numerator and the eligible count as its denominator. The pooled bar uses the sums across the two disjoint sites.
 
-![Synthetic measurement coverage. Site A has 92 of 120 eligible participants with both measurements, Site B has 53 of 80, and the pooled group has 145 of 200.](coverage.svg)
+![Of the eligible participants, 92 of 120 at Site A and 53 of 80 at Site B had both measurements. Overall coverage was 72.50% (145 of 200).](coverage.svg)
+
+The [site table](#reproduce-the-check) gives exact counts and percentages. The denominator matters even when a bar has no visible length. If a site has 0 paired participants out of 5 eligible participants, its coverage is 0%. If nobody is eligible, the figure shows 0 / 0 and N/A. The SVG description explains why coverage is undefined for that site.
 
 From the repository root, rebuild the figure with the Python standard library.
 
@@ -52,6 +54,6 @@ From the repository root, rebuild the figure with the Python standard library.
 python examples/denominator-audit/plot_coverage.py
 ```
 
-**What to hand over.** Include the [source CSV](aggregate.csv), [plotting script](plot_coverage.py), [SVG](coverage.svg), and the question above. To try another synthetic input, pass `--input` and a separate `--output` path. The figure's site counts and bar lengths update together.
+**What to hand over.** Include the [source CSV](aggregate.csv), [plotting script](plot_coverage.py), [SVG](coverage.svg), and the question above. To try another synthetic input, pass `--input` and a separate `--output` path. The figure's site counts, bar lengths, and internal description update together. Update the surrounding Markdown text and table separately when embedding a new export.
 
 **What to check.** Recalculate each displayed fraction from the CSV. In the SVG, read the horizontal positions of the 0% and 100% ticks. The distance from zero to the end of each teal bar divided by that full span must equal its unrounded fraction. For the pooled bar, 145/200 places the endpoint at 72.5% of the scale. Reserve 11/145 for the paired group's event proportion. Record any data or layout change in the figure handoff and identify which checks it affects.

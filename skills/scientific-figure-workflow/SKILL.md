@@ -24,6 +24,14 @@ Reuse an approved design when the comparison and reading task still fit. If stud
 3. **Review at two sizes.** At the intended publication width, read the figure and legend without zooming. Check which group, comparison, direction and uncertainty the reader can discern. Zoom in on dense areas for clipped intervals, overprinted text, obscured marks and intersections. Make each revision specific: name the panel, observed defect, intended change, and elements the revision must preserve.
 4. **Verify the deliverable.** Record which values and coordinates were checked, which rendered file was inspected, at what width, and in which application. When editable delivery is requested, open a copy in the intended editor, select and change a representative label and mark, save, and reopen. Record raster or outline exceptions and font substitutions. A successful SVG parse establishes structure; editor behavior requires the editor check.
 
+### Verify the text alternative where the figure will appear
+
+For a figure shared on the web, give it a short name and a description of the comparison and result. Derive percentages, counts, group labels, and missingness explanations from the same approved rows as the marks. For example, 0 of 5 participants yields 0% coverage. With 0 eligible participants, coverage is undefined. Keep the distinction in the labels and description. For dense plots, summarize the main pattern and point to a disclosure-approved table with clear headers. Apply the same disclosure rules to hidden metadata and visible text.
+
+In a standalone or inline SVG, link the name to its title and the description to its own element. Use unique IDs when placing several SVGs in one document. For an external image, supply alt text in the host document and provide the detailed values nearby. Inspect the delivered page's accessibility tree and check that the user can recover the same quantities after an edit or re-export. Record browser inspection and screen-reader testing separately.
+
+If the editor drops the title, description, role or ARIA references, regenerate the web copy or restore those fields against the final plotted values. Recheck the exported file and its host page before marking the text alternative verified.
+
 ### Check an interval table
 
 From this skill's folder, run the following on a UTF-8 CSV with columns `label,estimate,lower,upper`. It illustrates raw, nonnegative ratio measures such as hazard ratios displayed on a logarithmic axis.

@@ -9,7 +9,7 @@ def read_site_counts(path):
 
     with path.open(encoding="utf-8", newline="") as source:
         for row in csv.DictReader(source):
-            site = row["site"]
+            site = (row["site"] or "").strip()
             if not site or site in sites:
                 raise ValueError(f"Missing or repeated site label: {site!r}")
             site_eligible = int(row["eligible"])

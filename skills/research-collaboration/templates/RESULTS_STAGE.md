@@ -39,6 +39,8 @@ Identify source tables or calculation locations. Report failed checks, unobserve
 
 For a figure, record the panel, source run and columns, supported claim, and editable master or plotting script. Name the delivered artifact and final width. Record the data-to-mark check, the rendered-size inspection, and any edit/save/reopen test in the target editor separately. For a conceptual arrow, supply the relationship and its evidence status.
 
+For web delivery, identify the text alternative and any accompanying table. Record where you inspected the exported description and the embedding page, including any information lost in transit.
+
 ## Scientific findings
 
 | Comparison and measure | Estimate or result | Uncertainty, unit and denominator | Evidence location |
