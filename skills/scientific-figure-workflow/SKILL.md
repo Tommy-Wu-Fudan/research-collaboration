@@ -30,7 +30,17 @@ For a figure shared on the web, give it a short name and a description of the co
 
 In a standalone or inline SVG, link the name to its title and the description to its own element. Use unique IDs when placing several SVGs in one document. For an external image, supply alt text in the host document and provide the detailed values nearby. Inspect the delivered page's accessibility tree and check that the user can recover the same quantities after an edit or re-export. Record browser inspection and screen-reader testing separately.
 
-If the editor drops the title, description, role or ARIA references, regenerate the web copy or restore those fields against the final plotted values. Recheck the exported file and its host page before marking the text alternative verified.
+### Compare the last SVG export with the reviewed copy
+
+Keep a reviewed copy before editing or optimizing. For a static, standalone SVG with `role="img"`, one plain-text root `<title>` and one plain-text root `<desc>`, run the [read-only checker](scripts/check_svg_handoff.py) from this skill's folder.
+
+```sh
+python scripts/check_svg_handoff.py approved.svg exported.svg
+```
+
+The root must expose the figure and link each field by one unique ID using `aria-labelledby` and `aria-describedby`, respectively. Both files must meet this convention. Coordinated ID changes and whitespace differences are fine. A missing link or changed count stops the check. Other naming patterns need a separate review.
+
+On failure, compare the export with the final data. If the figure changed intentionally, review a new baseline. If an export dropped information, regenerate the web copy or repair the export settings. Never blindly paste the old description. A match covers only these fields. Check the visible labels and marks, host page and assistive technology separately.
 
 ### Check an interval table
 

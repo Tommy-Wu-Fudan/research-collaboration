@@ -57,3 +57,48 @@ python examples/denominator-audit/plot_coverage.py
 **What to hand over.** Include the [source CSV](aggregate.csv), [plotting script](plot_coverage.py), [SVG](coverage.svg), and the question above. To try another synthetic input, pass `--input` and a separate `--output` path. The figure's site counts, bar lengths, and internal description update together. Update the surrounding Markdown text and table separately when embedding a new export.
 
 **What to check.** Recalculate each displayed fraction from the CSV. In the SVG, read the horizontal positions of the 0% and 100% ticks. The distance from zero to the end of each teal bar divided by that full span must equal its unrounded fraction. For the pooled bar, 145/200 places the endpoint at 72.5% of the scale. Reserve 11/145 for the paired group's event proportion. Record any data or layout change in the figure handoff and identify which checks it affects.
+
+## Check the last export
+
+The pooled fraction 290/400 would draw exactly the same bar as 145/200. It would also describe twice as many people. Keep the reviewed SVG as a baseline and save the edited or optimized copy as `exported.svg` outside the example folder. From the repository root, run the [comparison](../../skills/scientific-figure-workflow/scripts/check_svg_handoff.py) with the path to that copy.
+
+```sh
+python skills/scientific-figure-workflow/scripts/check_svg_handoff.py examples/denominator-audit/coverage.svg exported.svg
+```
+
+A successful comparison exits with code 0. The checker reads both files without modifying them. It verifies this example's role, linked title and description, allowing renamed IDs if their links still resolve. A changed count in the description produces `<desc> text changed` even when the percentage stays fixed. Examine any failure against the CSV before repairing the export or approving a new baseline. The comparison cannot detect a changed bar with unchanged metadata.
+
+To replay the passing and failing cases without an editor, run `python -B -m unittest discover -s tests -p test_svg_handoff.py -v`. Keep the data checks above and inspect the final page at its intended size.
+
+### What an optimizer changed
+
+We tested SVGO 4.1.0 on the same [coverage plot](coverage.svg). We then embedded each result inline in a local page and ran only the `svg-img-alt` rule from axe-core 4.14.1. The last column compares each saved file with the original using the Python checker above.
+
+| Export settings | Linked IDs intact | Image role retained | Rectangles | axe rule | File comparison |
+| --- | --- | --- | ---: | --- | --- |
+| Default preset | No | No | 0 | Inapplicable | Fail |
+| Keep IDs | Yes | No | 0 | Inapplicable | Fail |
+| Keep role | No | Yes | 0 | Pass | Fail |
+| Keep both | Yes | Yes | 0 | Pass | Pass |
+| Keep both and retain rectangles | Yes | Yes | 7 | Pass | Pass |
+
+The default export retained the words inside the title and description. Chrome still exposed both strings in its accessibility tree, but the role changed from `image` to `SvgRoot`. The name rule skipped that export. Keeping the role alone made the rule pass with both ID references broken. The rule also passed when we changed a count only in the description.
+
+If you already use SVGO 4.1.0, these options reproduced the last row for this particular file. Pass the object as the second argument to `optimize`. Retaining rectangles makes it possible to check the bar widths as shown above. Other figures may use paths or transforms and need a different measurement.
+
+```js
+const options = {
+  plugins: [{
+    name: "preset-default",
+    params: {
+      overrides: {
+        cleanupIds: false,
+        removeUnknownsAndDefaults: { keepRoleAttr: true },
+        convertShapeToPath: false
+      }
+    }
+  }]
+}
+```
+
+The Python checker requires neither JavaScript package. For the source revisions, controls and limits of the browser test, see the [version notes](../../CHANGELOG.md).

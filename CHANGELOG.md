@@ -1,5 +1,22 @@
 # Version notes
 
+## 1.2.2 · 2026-12-18
+
+### Check what survives the last SVG export
+
+An edited figure can look unchanged while its description gives a different sample size. The [figure skill](skills/scientific-figure-workflow/SKILL.md#compare-the-last-svg-export-with-the-reviewed-copy) now includes a [read-only comparison](skills/scientific-figure-workflow/scripts/check_svg_handoff.py) for the standalone SVG convention in the [coverage example](examples/denominator-audit/README.md#check-the-last-export). Keep the reviewed file, compare the final copy and record the result in [RESULTS_STAGE](skills/research-collaboration/templates/RESULTS_STAGE.md). A mismatch calls for a check against the source table. The tool never writes the old text into the new file.
+
+Two projects informed the test design. Neither is a runtime dependency.
+
+- **SVGO 4.1.0** handles [ID references](https://github.com/svg/svgo/blob/5765cbe4e0a930dca648c6b81d335b1522cd7375/lib/svgo/tools.js#L264-L289), [ID removal](https://github.com/svg/svgo/blob/5765cbe4e0a930dca648c6b81d335b1522cd7375/plugins/cleanupIds.js#L252-L263) and [role retention](https://github.com/svg/svgo/blob/5765cbe4e0a930dca648c6b81d335b1522cd7375/plugins/removeUnknownsAndDefaults.js#L104-L116) separately. We ran five configurations. On this figure, keeping the linked IDs and role preserved the intended structure. Retaining rectangles also preserved the ability to measure the bars directly.
+- **axe-core 4.14.1** accepts several ways to name an image in its [SVG rule](https://github.com/dequelabs/axe-core/blob/c3f48c6357ceafa6677492091adbf89a72cad527/lib/rules/svg-img-alt.json#L1-L32). Its [test cases](https://github.com/dequelabs/axe-core/blob/c3f48c6357ceafa6677492091adbf89a72cad527/test/integration/rules/svg-img-alt/svg-img-alt.html#L137-L210) informed our controls. We separately compare the full description, including counts, against the reviewed copy. Alternative naming patterns fall outside this checker.
+
+### What the checks established
+
+- **Browser.** In an offline Chrome 158.0.8127.107 page, the original, five exports and two controls produced identical 680 × 241 screenshots. Removing the title and its name reference triggered the axe rule. Changing only "92 of 120" to "9 of 120" in the description passed that rule. In a separate control, Chrome exposed 290 of 400 in place of 145 of 200 even though the percentage stayed at 72.50%. We did not test screen-reader speech or perform a full accessibility audit.
+- **Editor.** In Illustrator 29.8.10, a disposable SVG retained a changed bar color, all three widths and 17 editable text values after reopening. The comparison caught the loss of the root title, description, role and both references. The sample distributed here still comes from the plotting script.
+- **Regression tests.** Run `python -B -m unittest discover -s tests -v`. The tests include broken links, duplicate IDs, changed counts, a damaged baseline and coordinated ID renaming. They also demonstrate why an unchanged description cannot certify a changed graphic.
+
 ## 1.2.1 · 2026-12-11
 
 ### Keep the chart and its text alternative in sync

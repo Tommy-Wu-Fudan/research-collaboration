@@ -32,7 +32,9 @@ A figure can be numerically correct and still answer the wrong question. The syn
 
 ![Paired measurement coverage was 76.67% at Site A (92 of 120), 66.25% at Site B (53 of 80), and 72.50% overall (145 of 200).](examples/denominator-audit/coverage.svg)
 
-Ask Codex: `$scientific-figure-workflow Check this figure against its source table. Name the denominator for each bar, verify its endpoint and label, then inspect readability at the intended width.` The same skill supports diagram and graphical-abstract reviews, including checks on arrow direction, evidence status, and editable output. [Reproduce the coverage figure](examples/denominator-audit/README.md#hand-off-a-figure-for-review) · [Read the figure skill](skills/scientific-figure-workflow/SKILL.md).
+Ask Codex: `$scientific-figure-workflow Check this figure against its source table. Name the denominator for each bar, verify its endpoint and label, then inspect readability at the intended width.` The same skill supports diagram and graphical-abstract reviews, including checks on arrow direction, evidence status, and editable output.
+
+[Reproduce the coverage figure](examples/denominator-audit/README.md#hand-off-a-figure-for-review) · [Check the last SVG export](examples/denominator-audit/README.md#check-the-last-export) · [Read the figure skill](skills/scientific-figure-workflow/SKILL.md)
 
 ## Start a study
 
