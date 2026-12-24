@@ -36,6 +36,14 @@ Ask Codex: `$scientific-figure-workflow Check this figure against its source tab
 
 [Reproduce the coverage figure](examples/denominator-audit/README.md#hand-off-a-figure-for-review) · [Check the last SVG export](examples/denominator-audit/README.md#check-the-last-export) · [Read the figure skill](skills/scientific-figure-workflow/SKILL.md)
 
+### Which way should the arrow point?
+
+In this synthetic forest plot, Site B's lower limit falls below the axis, Site C's upper limit exceeds it, and Site D's interval crosses both edges. Site E has no responses in either group, so there is no risk ratio to plot.
+
+![Email versus letter response risk ratios. A 1.20, B 0.59 with a left arrow, C 1.60 with a right arrow, D 1.00 with two arrows. Site E is not estimable.](examples/forest-plot/forest.svg)
+
+[Rebuild the plot from counts](examples/forest-plot/README.md) · [Check an axis window](skills/scientific-figure-workflow/SKILL.md#check-a-forest-plot-against-its-axis)
+
 ## Start a study
 
 **1. Set up the web reviewer once.** Create a ChatGPT Project for the study. Paste the [web reviewer instructions](skills/research-collaboration/references/web-project-instructions.md) into its project instructions. Add the [handoff protocol](skills/research-collaboration/references/handoff-protocol.md) and the five blank Markdown files in [templates](skills/research-collaboration/templates) as project sources. The reviewer uses the material you share with that project. Local files and cluster outputs travel in an explicit handoff.

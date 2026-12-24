@@ -1,0 +1,6 @@
+label,estimate,lower,upper,status,reason
+Site A,1.2,0.848610986828,1.69689059222,estimated,
+Site B,0.594339622642,0.396264140055,0.891424560881,estimated,
+Site C,1.6,1.14760316929,2.2307362584,estimated,
+Site D,1,0.464181896493,2.15432787783,estimated,
+Site E,,,,not_estimable,No responses in either group

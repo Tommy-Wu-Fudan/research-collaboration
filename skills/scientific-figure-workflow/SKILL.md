@@ -52,6 +52,18 @@ python scripts/check_intervals.py intervals.csv --effect-scale ratio --displayed
 
 Use `difference` or `log-ratio` with a linear axis and a displayed null of 0 for differences or already logarithmized ratios. Where the method allows a zero boundary for a raw ratio, it can appear on a linear axis. Supply optional columns `status,reason` to retain a `not_estimable` row with three empty numeric fields and its reason. The checker reports a reversed interval without rewriting the table. Inspect the actual export to verify the line, point, limits and any annotation.
 
+### Check a forest plot against its axis
+
+Add `--xlim MIN MAX` when the proposed horizontal bounds are known. Use the units in the table, before transforming or formatting ticks. For raw risk ratios on a log axis spanning 0.5 to 2, run:
+
+```sh
+python scripts/check_intervals.py intervals.csv --effect-scale ratio --displayed-null 1 --axis log --xlim 0.5 2
+```
+
+1. **Keep the point and reference visible.** This check stops if either is outside the window or if an interval misses the window or only touches it from outside. Widen the axis and rerun. Never move a point onto the border to make it fit.
+2. **Read both ends independently.** A `REVIEW` line can accompany a passing table check. For a partial interval, widen the axis or draw an outward arrow at each clipped end and print the full limits beside the row. With a window of 0.5 to 2, the interval 0.25 to 2.00 needs only a left arrow. Use unrounded limits. Check for a point covering an arrow. If the point falls outside its own interval, confirm the source row and interval method before changing anything.
+3. **Measure the actual export.** On a log scale, equal ratios span equal distances. Read the tick positions, recover the point and visible endpoints, and inspect arrow tips at final size. Check the complete numeric label and denominators against the source. Distinguish an off-axis estimate from an unavailable one. Keep the latter's reason visible.
+
 ## Return the figure
 
 Deliver the source table or approved alias, generating code or design master, figure, and a short verification note. State the supported claim, the source/run, checks completed, any blocked checks, and unresolved limits. In a research handoff, place those items alongside the corresponding `RESULTS_STAGE` run so a reviewer can locate the evidence. Keep restricted data inside its approved environment.

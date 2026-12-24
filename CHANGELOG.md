@@ -1,5 +1,29 @@
 # Version notes
 
+## 1.3.0 · 2026-12-25
+
+### Check both ends of a forest plot
+
+The [figure skill](skills/scientific-figure-workflow/SKILL.md#check-a-forest-plot-against-its-axis) now checks a proposed axis window with the optional `--xlim MIN MAX` argument to [check_intervals.py](skills/scientific-figure-workflow/scripts/check_intervals.py). Existing commands still work. A partial interval prompts review of the affected end. An invisible point, a hidden reference or an interval with no usable span inside the window calls for a wider axis. A point outside its interval prompts a source and method check. The input table stays unchanged.
+
+The [new example](examples/forest-plot/README.md) takes synthetic survey counts through risk ratios, interval estimates and a standalone SVG. The [result handoff](skills/research-collaboration/templates/RESULTS_STAGE.md) records which limits extend beyond the plot and how the final file was checked.
+
+### How we tested the convention
+
+We drew the same 14 synthetic cases in R 4.4.3 using two fixed revisions and measured the resulting PDFs. On a log axis from 0.5 to 2, we examined a point of 0.75 and an interval of 0.25 to 2.00. The lower end crosses the left edge. The upper end lands exactly on the right edge.
+
+- [forestploter 1.2.0](https://github.com/adayim/forestploter/blob/0e04d9dc911867328ab4271f2a69119df4d65565/R/makeci.R#L54-L133) drew a right arrow in this case and extended the line into the label column. The test used raw ratios with a [log axis](https://github.com/adayim/forestploter/blob/0e04d9dc911867328ab4271f2a69119df4d65565/R/draw_forest.R#L392-L397). This observation is specific to that revision and input.
+- [metafor 4.8-0](https://github.com/wviechtb/metafor/blob/82030a0b3b12947066b94bb1d4b45eefd325731a/R/forest.default.r#L815-L853) drew the left arrow and kept the line inside the panel. Here the input was on the log scale, with [exponentiated labels](https://github.com/wviechtb/metafor/blob/82030a0b3b12947066b94bb1d4b45eefd325731a/man/forest.default.Rd#L132-L143). Both packages could omit an off-axis point while showing part of its interval. We chose to flag that case before drawing.
+- [statsmodels 0.14.0](https://github.com/statsmodels/statsmodels/blob/v0.14.0/statsmodels/stats/contingency_tables.py#L747-L813) provided an independent numerical check of the four estimable rows. All ratios and confidence limits agreed with the exported table to within 0.00000000001. We disabled zero-cell adjustment and kept the fifth row explicitly unavailable.
+
+These projects are optional comparisons. The example and tests run with the Python standard library.
+
+### What was verified
+
+- **Data and geometry.** The tests recover values from the displayed ticks and detect changes to a count, marker, interval, arrow, reference line, row alignment or description. Among the 14 separate window checks, two passed directly, seven prompted review and five stopped because the point or interval would be hidden or would only touch the window.
+- **Rendering.** Chrome 159.0.8154.113 displayed the example at widths of 900 and 680 CSS pixels. The 34 text elements stayed within the figure without overlapping one another. We inspected both images and the inline SVG's accessible name and description. Screen-reader speech and printed output were not tested.
+- **Editing.** Illustrator 30.8.2 retained a label edit, a changed point fill, 34 editable text elements and eight selectable points and arrowheads across separate AI and SVG reopen checks. The editor's SVG export lost its root title, description, role and both ARIA links. The published SVG comes from the script.
+
 ## 1.2.2 · 2026-12-18
 
 ### Check what survives the last SVG export

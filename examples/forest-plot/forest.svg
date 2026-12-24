@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="forest-title" aria-describedby="forest-desc">
+<title id="forest-title">Survey response at 30 days</title>
+<desc id="forest-desc">Synthetic 30-day survey responses. Email versus letter invitations. Risk ratios with 95% confidence intervals. Arrows indicate limits beyond the axis. Site A: 48/160 vs 45/180. 1.20 (0.85 – 1.70). Site B: 28/160 vs 53/180. 0.59 (0.40 – 0.89). Site C: 60/150 vs 40/160. 1.60 (1.15 – 2.23). Site D: 12/150 vs 12/150. 1.00 (0.46 – 2.15). Site E: 0/100 vs 0/100. Not estimable. No responses in either group.</desc>
+<rect width="900" height="426" fill="#fff"/>
+<text x="28" y="38" text-anchor="start" font-size="27" font-weight="bold" fill="#183349">Survey response at 30 days</text>
+<text x="28" y="65" text-anchor="start" font-size="17" font-weight="normal" fill="#465f70">Email versus letter invitations by site</text>
+<text x="870" y="38" text-anchor="end" font-size="14" font-weight="bold" fill="#09675f">SYNTHETIC EXAMPLE</text>
+<rect x="20" y="79" width="860" height="34" fill="#ecf3f5"/>
+<text x="30" y="102" text-anchor="start" font-size="16" font-weight="bold" fill="#183349">Site</text>
+<text x="152" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#183349">Email n/N</text>
+<text x="272" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#183349">Letter n/N</text>
+<text x="492" y="102" text-anchor="middle" font-size="16" font-weight="bold" fill="#183349">Risk ratio</text>
+<text x="664" y="102" text-anchor="start" font-size="16" font-weight="bold" fill="#183349">Risk ratio (95% CI)</text>
+<line class="guide" x1="360.0" x2="360.0" y1="113" y2="345" stroke="#cad8dd" stroke-width="1.2"/>
+<text x="360.0" y="366" text-anchor="middle" font-size="16" font-weight="normal" fill="#183349">0.5</text>
+<line class="guide" x1="492.0" x2="492.0" y1="113" y2="345" stroke="#63798a" stroke-width="1.2"/>
+<text x="492.0" y="366" text-anchor="middle" font-size="16" font-weight="normal" fill="#183349">1</text>
+<line class="guide" x1="624.0" x2="624.0" y1="113" y2="345" stroke="#cad8dd" stroke-width="1.2"/>
+<text x="624.0" y="366" text-anchor="middle" font-size="16" font-weight="normal" fill="#183349">2</text>
+<g id="site-1">
+<text x="30" y="142" text-anchor="start" font-size="17" font-weight="bold" fill="#183349">Site A</text>
+<text x="152" y="142" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">48/160</text>
+<text x="272" y="142" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">45/180</text>
+<line class="interval" x1="460.7391" x2="592.7019" y1="136" y2="136" stroke="#12766c" stroke-width="2.4"/>
+<line class="cap-left" x1="460.7391" x2="460.7391" y1="131" y2="141" stroke="#12766c" stroke-width="2"/>
+<line class="cap-right" x1="592.7019" x2="592.7019" y1="131" y2="141" stroke="#12766c" stroke-width="2"/>
+<circle class="estimate" cx="526.7205" cy="136" r="6" fill="#075951" stroke="white" stroke-width="1.2"/>
+<text x="664" y="142" text-anchor="start" font-size="17" font-weight="normal" fill="#183349">1.20 (0.85 – 1.70)</text>
+<line x1="20" x2="880" y1="159" y2="159" stroke="#dfE7ea"/>
+</g>
+<g id="site-2">
+<text x="30" y="188" text-anchor="start" font-size="17" font-weight="bold" fill="#183349">Site B</text>
+<text x="152" y="188" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">28/160</text>
+<text x="272" y="188" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">53/180</text>
+<line class="interval" x1="360.0000" x2="470.1124" y1="182" y2="182" stroke="#12766c" stroke-width="2.4"/>
+<polygon class="arrow-left" fill="#12766c" points="360.0,182 369.0,177 369.0,187"/>
+<line class="cap-right" x1="470.1124" x2="470.1124" y1="177" y2="187" stroke="#12766c" stroke-width="2"/>
+<circle class="estimate" cx="392.9154" cy="182" r="6" fill="#075951" stroke="white" stroke-width="1.2"/>
+<text x="664" y="188" text-anchor="start" font-size="17" font-weight="normal" fill="#183349">0.59 (0.40 – 0.89)</text>
+<line x1="20" x2="880" y1="205" y2="205" stroke="#dfE7ea"/>
+</g>
+<g id="site-3">
+<text x="30" y="234" text-anchor="start" font-size="17" font-weight="bold" fill="#183349">Site C</text>
+<text x="152" y="234" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">60/150</text>
+<text x="272" y="234" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">40/160</text>
+<line class="interval" x1="518.2183" x2="624.0000" y1="228" y2="228" stroke="#12766c" stroke-width="2.4"/>
+<line class="cap-left" x1="518.2183" x2="518.2183" y1="223" y2="233" stroke="#12766c" stroke-width="2"/>
+<polygon class="arrow-right" fill="#12766c" points="624.0,228 615.0,223 615.0,233"/>
+<circle class="estimate" cx="581.5055" cy="228" r="6" fill="#075951" stroke="white" stroke-width="1.2"/>
+<text x="664" y="234" text-anchor="start" font-size="17" font-weight="normal" fill="#183349">1.60 (1.15 – 2.23)</text>
+<line x1="20" x2="880" y1="251" y2="251" stroke="#dfE7ea"/>
+</g>
+<g id="site-4">
+<text x="30" y="280" text-anchor="start" font-size="17" font-weight="bold" fill="#183349">Site D</text>
+<text x="152" y="280" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">12/150</text>
+<text x="272" y="280" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">12/150</text>
+<line class="interval" x1="360.0000" x2="624.0000" y1="274" y2="274" stroke="#12766c" stroke-width="2.4"/>
+<polygon class="arrow-left" fill="#12766c" points="360.0,274 369.0,269 369.0,279"/>
+<polygon class="arrow-right" fill="#12766c" points="624.0,274 615.0,269 615.0,279"/>
+<circle class="estimate" cx="492.0000" cy="274" r="6" fill="#075951" stroke="white" stroke-width="1.2"/>
+<text x="664" y="280" text-anchor="start" font-size="17" font-weight="normal" fill="#183349">1.00 (0.46 – 2.15)</text>
+<line x1="20" x2="880" y1="297" y2="297" stroke="#dfE7ea"/>
+</g>
+<g id="site-5">
+<text x="30" y="326" text-anchor="start" font-size="17" font-weight="bold" fill="#183349">Site E</text>
+<text x="152" y="326" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">0/100</text>
+<text x="272" y="326" text-anchor="middle" font-size="17" font-weight="normal" fill="#183349">0/100</text>
+<text x="664" y="318" text-anchor="start" font-size="16" font-weight="bold" fill="#183349">Not estimable</text>
+<text x="664" y="336" text-anchor="start" font-size="14" font-weight="normal" fill="#465f70">No responses in either group</text>
+<line x1="20" x2="880" y1="343" y2="343" stroke="#dfE7ea"/>
+</g>
+<text x="28" y="393" text-anchor="start" font-size="15" font-weight="normal" fill="#405a6b">n/N = responses / invitations. The risk ratio uses the letter group as reference.</text>
+<text x="28" y="414" text-anchor="start" font-size="15" font-weight="normal" fill="#405a6b">Arrows show where a 95% interval continues beyond the log axis. Full limits appear at right.</text>
+</svg>
