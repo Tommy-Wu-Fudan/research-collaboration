@@ -1,0 +1,15 @@
+feature,trait,beta,lower,upper,status
+m3,fat,-0.18,-0.28,-0.08,estimated
+l1,fat,0.22,0.15,0.29,estimated
+p3,fat,-0.12,-0.21,-0.03,estimated
+p1,fat,0.24,0.15,0.33,estimated
+l4,fat,0.04,-0.05,0.13,estimated
+p2,fat,0.15,0.07,0.23,estimated
+m1,fat,0.06,-0.05,0.17,estimated
+p4,fat,-0.23,-0.30,-0.16,estimated
+l3,fat,0.00,-0.08,0.08,estimated
+l2,fat,0.16,0.06,0.26,estimated
+m2,fat,,,,not_measured
+p5,fat,-0.02,-0.14,0.10,estimated
+l5,fat,-0.21,-0.33,-0.09,estimated
+m4,fat,0.13,0.03,0.23,estimated

@@ -1,0 +1,413 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1145" height="828" viewBox="0 0 1145 828" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="bridge-title" aria-describedby="bridge-desc">
+<title id="bridge-title">Cross-trait profiles and replication for Liver fat</title>
+<desc id="bridge-desc">Standardized coefficients for 14 features and 6 traits in 4,800 participants. Read each row across to the Liver fat estimate and 95% confidence interval in 1,200 other participants. The accompanying CSV tables provide values and missingness codes.</desc>
+<rect x="0" y="0" width="1145" height="828" fill="#ffffff"/>
+<text x="22" y="34" font-size="26" fill="#142c41" text-anchor="start" font-weight="bold">a</text>
+<text x="53" y="34" font-size="21" fill="#142c41" text-anchor="start" font-weight="bold">Discovery profiles</text>
+<text x="53" y="62" font-size="16" fill="#41586b" text-anchor="start">4,800 participants</text>
+<text x="708" y="34" font-size="26" fill="#142c41" text-anchor="start" font-weight="bold">b</text>
+<text x="739" y="34" font-size="21" fill="#142c41" text-anchor="start" font-weight="bold">Replication · Liver fat</text>
+<text x="739" y="62" font-size="16" fill="#41586b" text-anchor="start">1,200 participants</text>
+<line x1="22" y1="75" x2="695" y2="75" stroke="#142c41" stroke-width="1.6"/>
+<line x1="708" y1="75" x2="1123" y2="75" stroke="#142c41" stroke-width="1.6"/>
+<text x="22" y="149.44" font-size="16" fill="#41586b" text-anchor="start" font-weight="bold">Layer</text>
+<text x="572" y="149.44" font-size="16" fill="#41586b" text-anchor="start" font-weight="bold">Feature</text>
+<text x="818" y="149.44" font-size="16" fill="#41586b" text-anchor="middle" font-weight="bold">Standardized β</text>
+<text x="969" y="149.44" font-size="16" fill="#41586b" text-anchor="middle" font-weight="bold">β</text>
+<text x="1056" y="149.44" font-size="16" fill="#41586b" text-anchor="middle" font-weight="bold">95% CI</text>
+<text x="203" y="99" font-size="15" fill="#41586b" text-anchor="middle" font-weight="bold">Glycemia</text>
+<line x1="136" y1="108" x2="270" y2="108" stroke="#748693" stroke-width="1.6"/>
+<text x="169" y="141.6" font-size="15" fill="#142c41" text-anchor="middle">Glucose</text>
+<text x="237" y="141.6" font-size="15" fill="#142c41" text-anchor="middle">HbA1c</text>
+<text x="347" y="99" font-size="15" fill="#41586b" text-anchor="middle" font-weight="bold">Lipids</text>
+<line x1="280" y1="108" x2="414" y2="108" stroke="#748693" stroke-width="1.6"/>
+<text x="313" y="141.6" font-size="15" fill="#142c41" text-anchor="middle">HDL-C</text>
+<text x="381" y="141.6" font-size="15" fill="#142c41" text-anchor="middle">TG</text>
+<text x="491" y="99" font-size="15" fill="#41586b" text-anchor="middle" font-weight="bold">Liver</text>
+<line x1="424" y1="108" x2="558" y2="108" stroke="#748693" stroke-width="1.6"/>
+<text x="457" y="141.6" font-size="15" fill="#142c41" text-anchor="middle">ALT</text>
+<text x="525" y="131.6" font-size="15" fill="#142c41" text-anchor="middle" font-weight="bold">Liver</text>
+<text x="525" y="151.6" font-size="15" fill="#142c41" text-anchor="middle" font-weight="bold">fat</text>
+<text x="22" y="260.1" font-size="15" fill="#47619b" text-anchor="start" font-weight="bold">Proteins</text>
+<rect x="123" y="166" width="4" height="178" fill="#47619b"/>
+<rect x="490" y="164" width="70" height="182" fill="none" stroke="#213e50" stroke-width="1.7"/>
+<text x="22" y="432.1" font-size="15" fill="#80609b" text-anchor="start" font-weight="bold">Metabolites</text>
+<rect x="123" y="356" width="4" height="142" fill="#80609b"/>
+<line x1="22" y1="350" x2="1123" y2="350" stroke="#c6d2d9" stroke-width="1"/>
+<rect x="490" y="354" width="70" height="146" fill="none" stroke="#213e50" stroke-width="1.7"/>
+<text x="22" y="604.1" font-size="15" fill="#137668" text-anchor="start" font-weight="bold">Lipids</text>
+<rect x="123" y="510" width="4" height="178" fill="#137668"/>
+<line x1="22" y1="504" x2="1123" y2="504" stroke="#c6d2d9" stroke-width="1"/>
+<rect x="490" y="508" width="70" height="182" fill="none" stroke="#213e50" stroke-width="1.7"/>
+<line x1="713" y1="165" x2="713" y2="689" stroke="#dae1e5" stroke-width="1.2"/>
+<text x="713" y="712" font-size="15" fill="#41586b" text-anchor="middle">−0.40</text>
+<line x1="818" y1="165" x2="818" y2="689" stroke="#70828f" stroke-width="1.2"/>
+<text x="818" y="712" font-size="15" fill="#41586b" text-anchor="middle">0</text>
+<line x1="923" y1="165" x2="923" y2="689" stroke="#dae1e5" stroke-width="1.2"/>
+<text x="923" y="712" font-size="15" fill="#41586b" text-anchor="middle">0.40</text>
+<g id="row-p1">
+<text x="572" y="188.44" font-size="16" fill="#142c41" text-anchor="start">Cytokine A</text>
+<rect x="136" y="166" width="66" height="34" fill="#e2b8b0" data-trait="glu"/>
+<line x1="165" y1="183" x2="173" y2="183" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="179" x2="169" y2="187" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="166" width="66" height="34" fill="#da9f96" data-trait="a1c"/>
+<line x1="233" y1="183" x2="241" y2="183" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="179" x2="237" y2="187" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="166" width="66" height="34" fill="#70a8b0" data-trait="hdl"/>
+<line x1="309" y1="183" x2="317" y2="183" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="166" width="66" height="34" fill="#c86e61" data-trait="tg"/>
+<line x1="377" y1="183" x2="385" y2="183" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="179" x2="381" y2="187" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="166" width="66" height="34" fill="#d89a90" data-trait="alt"/>
+<line x1="453" y1="183" x2="461" y2="183" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="179" x2="457" y2="187" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="166" width="66" height="34" fill="#c6695c" data-trait="fat"/>
+<text x="525" y="188" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.29</text>
+<line x1="857.375" y1="183" x2="904.625" y2="183" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="857.375" y1="178.5" x2="857.375" y2="187.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="904.625" y1="178.5" x2="904.625" y2="187.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="881.0000" cy="183" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="188" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.24</text>
+<text x="1056" y="188" font-size="16" fill="#41586b" text-anchor="middle">(0.15, 0.33)</text>
+</g>
+<g id="row-p2">
+<text x="572" y="224.44" font-size="16" fill="#142c41" text-anchor="start">Receptor B</text>
+<rect x="136" y="202" width="66" height="34" fill="#ebd1ca" data-trait="glu"/>
+<line x1="165" y1="219" x2="173" y2="219" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="215" x2="169" y2="223" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="202" width="66" height="34" fill="#f0dfda" data-trait="a1c"/>
+<line x1="233" y1="219" x2="241" y2="219" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="215" x2="237" y2="223" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="202" width="66" height="34" fill="#a8c9cc" data-trait="hdl"/>
+<line x1="309" y1="219" x2="317" y2="219" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="202" width="66" height="34" fill="#d1877b" data-trait="tg"/>
+<line x1="377" y1="219" x2="385" y2="219" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="215" x2="381" y2="223" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="202" width="66" height="34" fill="#ca7366" data-trait="alt"/>
+<line x1="453" y1="219" x2="461" y2="219" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="215" x2="457" y2="223" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="202" width="66" height="34" fill="#da9f96" data-trait="fat"/>
+<text x="525" y="224" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.18</text>
+<line x1="836.375" y1="219" x2="878.375" y2="219" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="836.375" y1="214.5" x2="836.375" y2="223.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="878.375" y1="214.5" x2="878.375" y2="223.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="857.3750" cy="219" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="224" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.15</text>
+<text x="1056" y="224" font-size="16" fill="#41586b" text-anchor="middle">(0.07, 0.23)</text>
+</g>
+<g id="row-p3">
+<text x="572" y="260.44" font-size="16" fill="#142c41" text-anchor="start">Enzyme C</text>
+<rect x="136" y="238" width="66" height="34" fill="#89b6bc" data-trait="glu"/>
+<line x1="165" y1="255" x2="173" y2="255" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="238" width="66" height="34" fill="#5799a3" data-trait="a1c"/>
+<line x1="233" y1="255" x2="241" y2="255" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="238" width="66" height="34" fill="#f2e4df" data-trait="hdl"/>
+<line x1="309" y1="255" x2="317" y2="255" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="313" y1="251" x2="313" y2="259" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="238" width="66" height="34" fill="#aecccf" data-trait="tg"/>
+<line x1="377" y1="255" x2="385" y2="255" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="238" width="66" height="34" fill="#f9f8f4" data-trait="alt"/>
+<text x="457" y="260" font-size="14" fill="#0a1521" text-anchor="middle">0</text>
+<rect x="492" y="238" width="66" height="34" fill="#c7dbdb" data-trait="fat"/>
+<text x="525" y="260" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">−0.08</text>
+<line x1="762.875" y1="255" x2="810.125" y2="255" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="762.875" y1="250.5" x2="762.875" y2="259.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="810.125" y1="250.5" x2="810.125" y2="259.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="786.5000" cy="255" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="260" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">−0.12</text>
+<text x="1056" y="260" font-size="16" fill="#41586b" text-anchor="middle">(−0.21, −0.03)</text>
+</g>
+<g id="row-p4">
+<text x="572" y="296.44" font-size="16" fill="#142c41" text-anchor="start">Transporter D</text>
+<rect x="136" y="274" width="66" height="34" fill="#b5d0d2" data-trait="glu"/>
+<line x1="165" y1="291" x2="173" y2="291" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="274" width="66" height="34" fill="#aecccf" data-trait="a1c"/>
+<line x1="233" y1="291" x2="241" y2="291" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="274" width="66" height="34" fill="#c35f51" data-trait="hdl"/>
+<line x1="309" y1="291" x2="317" y2="291" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="313" y1="287" x2="313" y2="295" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="274" width="66" height="34" fill="#83b3b9" data-trait="tg"/>
+<line x1="377" y1="291" x2="385" y2="291" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="274" width="66" height="34" fill="#70a8b0" data-trait="alt"/>
+<line x1="453" y1="291" x2="461" y2="291" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="274" width="66" height="34" fill="#4b929d" data-trait="fat"/>
+<text x="525" y="296" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">−0.28</text>
+<line x1="739.25" y1="291" x2="776" y2="291" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="739.25" y1="286.5" x2="739.25" y2="295.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="776" y1="286.5" x2="776" y2="295.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="757.6250" cy="291" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="296" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">−0.23</text>
+<text x="1056" y="296" font-size="16" fill="#41586b" text-anchor="middle">(−0.30, −0.16)</text>
+</g>
+<g id="row-p5">
+<text x="572" y="332.44" font-size="16" fill="#142c41" text-anchor="start">Protease E</text>
+<rect x="136" y="310" width="66" height="34" fill="#f4e9e4" data-trait="glu"/>
+<line x1="165" y1="327" x2="173" y2="327" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="323" x2="169" y2="331" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="310" width="66" height="34" fill="#eedad4" data-trait="a1c"/>
+<line x1="233" y1="327" x2="241" y2="327" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="323" x2="237" y2="331" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="310" width="66" height="34" fill="#e5ebee" data-trait="hdl"/>
+<text x="313" y="332" font-size="15" fill="#41586b" text-anchor="middle">NE</text>
+<rect x="348" y="310" width="66" height="34" fill="#f7f3ef" data-trait="tg"/>
+<line x1="377" y1="327" x2="385" y2="327" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="323" x2="381" y2="331" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="310" width="66" height="34" fill="#e6edeb" data-trait="alt"/>
+<line x1="453" y1="327" x2="461" y2="327" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="310" width="66" height="34" fill="#edd6cf" data-trait="fat"/>
+<text x="525" y="332" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.07</text>
+<line x1="781.25" y1="327" x2="844.25" y2="327" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="781.25" y1="322.5" x2="781.25" y2="331.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="844.25" y1="322.5" x2="844.25" y2="331.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="812.7500" cy="327" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="332" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">−0.02</text>
+<text x="1056" y="332" font-size="16" fill="#41586b" text-anchor="middle">(−0.14, 0.10)</text>
+</g>
+<g id="row-m1">
+<text x="572" y="378.44" font-size="16" fill="#142c41" text-anchor="start">Amino acid A</text>
+<rect x="136" y="356" width="66" height="34" fill="#c6695c" data-trait="glu"/>
+<line x1="165" y1="373" x2="173" y2="373" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="369" x2="169" y2="377" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="356" width="66" height="34" fill="#bc4c3c" data-trait="a1c"/>
+<line x1="233" y1="373" x2="241" y2="373" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="237" y1="369" x2="237" y2="377" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="280" y="356" width="66" height="34" fill="#e0e9e8" data-trait="hdl"/>
+<line x1="309" y1="373" x2="317" y2="373" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="356" width="66" height="34" fill="#e6c2ba" data-trait="tg"/>
+<line x1="377" y1="373" x2="385" y2="373" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="369" x2="381" y2="377" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="356" width="66" height="34" fill="#eedad4" data-trait="alt"/>
+<line x1="453" y1="373" x2="461" y2="373" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="369" x2="457" y2="377" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="356" width="66" height="34" fill="#e9ccc5" data-trait="fat"/>
+<text x="525" y="378" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.09</text>
+<line x1="804.875" y1="373" x2="862.625" y2="373" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="804.875" y1="368.5" x2="804.875" y2="377.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="862.625" y1="368.5" x2="862.625" y2="377.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="833.7500" cy="373" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="378" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.06</text>
+<text x="1056" y="378" font-size="16" fill="#41586b" text-anchor="middle">(−0.05, 0.17)</text>
+</g>
+<g id="row-m2">
+<text x="572" y="414.44" font-size="16" fill="#142c41" text-anchor="start">Bile acid B</text>
+<rect x="136" y="392" width="66" height="34" fill="#d28c80" data-trait="glu"/>
+<line x1="165" y1="409" x2="173" y2="409" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="405" x2="169" y2="413" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="392" width="66" height="34" fill="#dba49b" data-trait="a1c"/>
+<line x1="233" y1="409" x2="241" y2="409" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="405" x2="237" y2="413" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="392" width="66" height="34" fill="#cddede" data-trait="hdl"/>
+<line x1="309" y1="409" x2="317" y2="409" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="392" width="66" height="34" fill="#f0dfda" data-trait="tg"/>
+<line x1="377" y1="409" x2="385" y2="409" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="405" x2="381" y2="413" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="392" width="66" height="34" fill="#e6c2ba" data-trait="alt"/>
+<line x1="453" y1="409" x2="461" y2="409" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="405" x2="457" y2="413" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="392" width="66" height="34" fill="#d89a90" data-trait="fat"/>
+<text x="525" y="414" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.19</text>
+<text x="1031" y="414" font-size="15" fill="#41586b" text-anchor="middle">Not measured</text>
+</g>
+<g id="row-m3">
+<text x="572" y="450.44" font-size="16" fill="#142c41" text-anchor="start">Organic acid C</text>
+<rect x="136" y="428" width="66" height="34" fill="#2c808e" data-trait="glu"/>
+<line x1="165" y1="445" x2="173" y2="445" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="204" y="428" width="66" height="34" fill="#76abb3" data-trait="a1c"/>
+<line x1="233" y1="445" x2="241" y2="445" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="428" width="66" height="34" fill="#e8c7c0" data-trait="hdl"/>
+<line x1="309" y1="445" x2="317" y2="445" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="313" y1="441" x2="313" y2="449" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="428" width="66" height="34" fill="#8fbabf" data-trait="tg"/>
+<line x1="377" y1="445" x2="385" y2="445" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="428" width="66" height="34" fill="#c7dbdb" data-trait="alt"/>
+<line x1="453" y1="445" x2="461" y2="445" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="428" width="66" height="34" fill="#64a0aa" data-trait="fat"/>
+<text x="525" y="450" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">−0.24</text>
+<line x1="744.5" y1="445" x2="797" y2="445" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="744.5" y1="440.5" x2="744.5" y2="449.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="797" y1="440.5" x2="797" y2="449.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="770.7500" cy="445" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="450" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">−0.18</text>
+<text x="1056" y="450" font-size="16" fill="#41586b" text-anchor="middle">(−0.28, −0.08)</text>
+</g>
+<g id="row-m4">
+<text x="572" y="486.44" font-size="16" fill="#142c41" text-anchor="start">Indole D</text>
+<rect x="136" y="464" width="66" height="34" fill="#dae6e4" data-trait="glu"/>
+<line x1="165" y1="481" x2="173" y2="481" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="464" width="66" height="34" fill="#c1d7d8" data-trait="a1c"/>
+<line x1="233" y1="481" x2="241" y2="481" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="464" width="66" height="34" fill="#ebd1ca" data-trait="hdl"/>
+<line x1="309" y1="481" x2="317" y2="481" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="313" y1="477" x2="313" y2="485" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="464" width="66" height="34" fill="#d89a90" data-trait="tg"/>
+<line x1="377" y1="481" x2="385" y2="481" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="477" x2="381" y2="485" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="464" width="66" height="34" fill="#e0b3aa" data-trait="alt"/>
+<line x1="453" y1="481" x2="461" y2="481" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="477" x2="457" y2="485" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="464" width="66" height="34" fill="#dda9a0" data-trait="fat"/>
+<text x="525" y="486" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.16</text>
+<line x1="825.875" y1="481" x2="878.375" y2="481" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="825.875" y1="476.5" x2="825.875" y2="485.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="878.375" y1="476.5" x2="878.375" y2="485.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="852.1250" cy="481" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="486" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.13</text>
+<text x="1056" y="486" font-size="16" fill="#41586b" text-anchor="middle">(0.03, 0.23)</text>
+</g>
+<g id="row-l1">
+<text x="572" y="532.44" font-size="16" fill="#142c41" text-anchor="start">Ceramide A</text>
+<rect x="136" y="510" width="66" height="34" fill="#dda9a0" data-trait="glu"/>
+<line x1="165" y1="527" x2="173" y2="527" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="523" x2="169" y2="531" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="510" width="66" height="34" fill="#e6c2ba" data-trait="a1c"/>
+<line x1="233" y1="527" x2="241" y2="527" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="523" x2="237" y2="531" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="510" width="66" height="34" fill="#5d9da6" data-trait="hdl"/>
+<line x1="309" y1="527" x2="317" y2="527" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="510" width="66" height="34" fill="#be5142" data-trait="tg"/>
+<line x1="377" y1="527" x2="385" y2="527" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="381" y1="523" x2="381" y2="531" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="424" y="510" width="66" height="34" fill="#d1877b" data-trait="alt"/>
+<line x1="453" y1="527" x2="461" y2="527" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="523" x2="457" y2="531" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="510" width="66" height="34" fill="#cc786c" data-trait="fat"/>
+<text x="525" y="532" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.26</text>
+<line x1="857.375" y1="527" x2="894.125" y2="527" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="857.375" y1="522.5" x2="857.375" y2="531.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="894.125" y1="522.5" x2="894.125" y2="531.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="875.7500" cy="527" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="532" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.22</text>
+<text x="1056" y="532" font-size="16" fill="#41586b" text-anchor="middle">(0.15, 0.29)</text>
+</g>
+<g id="row-l2">
+<text x="572" y="568.44" font-size="16" fill="#142c41" text-anchor="start">Sterol B</text>
+<rect x="136" y="546" width="66" height="34" fill="#f2e4df" data-trait="glu"/>
+<line x1="165" y1="563" x2="173" y2="563" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="559" x2="169" y2="567" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="546" width="66" height="34" fill="#e9ccc5" data-trait="a1c"/>
+<line x1="233" y1="563" x2="241" y2="563" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="559" x2="237" y2="567" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="546" width="66" height="34" fill="#448e9a" data-trait="hdl"/>
+<line x1="309" y1="563" x2="317" y2="563" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="546" width="66" height="34" fill="#c35f51" data-trait="tg"/>
+<line x1="377" y1="563" x2="385" y2="563" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="559" x2="381" y2="567" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="546" width="66" height="34" fill="#dba49b" data-trait="alt"/>
+<line x1="453" y1="563" x2="461" y2="563" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="559" x2="457" y2="567" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="546" width="66" height="34" fill="#e0b3aa" data-trait="fat"/>
+<text x="525" y="568" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.14</text>
+<line x1="833.75" y1="563" x2="886.25" y2="563" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="833.75" y1="558.5" x2="833.75" y2="567.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="886.25" y1="558.5" x2="886.25" y2="567.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="860.0000" cy="563" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="568" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.16</text>
+<text x="1056" y="568" font-size="16" fill="#41586b" text-anchor="middle">(0.06, 0.26)</text>
+</g>
+<g id="row-l3">
+<text x="572" y="604.44" font-size="16" fill="#142c41" text-anchor="start">Ether lipid C</text>
+<rect x="136" y="582" width="66" height="34" fill="#edd6cf" data-trait="glu"/>
+<line x1="165" y1="599" x2="173" y2="599" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="169" y1="595" x2="169" y2="603" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="582" width="66" height="34" fill="#edf1ee" data-trait="a1c"/>
+<line x1="233" y1="599" x2="241" y2="599" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="582" width="66" height="34" fill="#89b6bc" data-trait="hdl"/>
+<line x1="309" y1="599" x2="317" y2="599" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="582" width="66" height="34" fill="#d1877b" data-trait="tg"/>
+<line x1="377" y1="599" x2="385" y2="599" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="381" y1="595" x2="381" y2="603" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="582" width="66" height="34" fill="#f3f4f1" data-trait="alt"/>
+<line x1="453" y1="599" x2="461" y2="599" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="582" width="66" height="34" fill="#dae6e4" data-trait="fat"/>
+<text x="525" y="604" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">−0.05</text>
+<line x1="797" y1="599" x2="839" y2="599" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="797" y1="594.5" x2="797" y2="603.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="839" y1="594.5" x2="839" y2="603.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="818.0000" cy="599" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="604" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.00</text>
+<text x="1056" y="604" font-size="16" fill="#41586b" text-anchor="middle">(−0.08, 0.08)</text>
+</g>
+<g id="row-l4">
+<text x="572" y="640.44" font-size="16" fill="#142c41" text-anchor="start">Glycolipid D</text>
+<rect x="136" y="618" width="66" height="34" fill="#e5ebee" data-trait="glu"/>
+<text x="169" y="640" font-size="15" fill="#41586b" text-anchor="middle">NM</text>
+<rect x="204" y="618" width="66" height="34" fill="#f5eee9" data-trait="a1c"/>
+<line x1="233" y1="635" x2="241" y2="635" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="237" y1="631" x2="237" y2="639" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="618" width="66" height="34" fill="#da9f96" data-trait="hdl"/>
+<line x1="309" y1="635" x2="317" y2="635" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="313" y1="631" x2="313" y2="639" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="618" width="66" height="34" fill="#cddede" data-trait="tg"/>
+<line x1="377" y1="635" x2="385" y2="635" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="618" width="66" height="34" fill="#eedad4" data-trait="alt"/>
+<line x1="453" y1="635" x2="461" y2="635" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="457" y1="631" x2="457" y2="639" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="618" width="66" height="34" fill="#f7f3ef" data-trait="fat"/>
+<text x="525" y="640" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">0.01</text>
+<line x1="804.875" y1="635" x2="852.125" y2="635" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="804.875" y1="630.5" x2="804.875" y2="639.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="852.125" y1="630.5" x2="852.125" y2="639.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="828.5000" cy="635" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="640" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">0.04</text>
+<text x="1056" y="640" font-size="16" fill="#41586b" text-anchor="middle">(−0.05, 0.13)</text>
+</g>
+<g id="row-l5">
+<text x="572" y="676.44" font-size="16" fill="#142c41" text-anchor="start">Fatty acid E</text>
+<rect x="136" y="654" width="66" height="34" fill="#dae6e4" data-trait="glu"/>
+<line x1="165" y1="671" x2="173" y2="671" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="204" y="654" width="66" height="34" fill="#b5d0d2" data-trait="a1c"/>
+<line x1="233" y1="671" x2="241" y2="671" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="280" y="654" width="66" height="34" fill="#cd7d71" data-trait="hdl"/>
+<line x1="309" y1="671" x2="317" y2="671" stroke="#0a1521" stroke-width="1.5"/>
+<line x1="313" y1="667" x2="313" y2="675" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="348" y="654" width="66" height="34" fill="#6aa4ad" data-trait="tg"/>
+<line x1="377" y1="671" x2="385" y2="671" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="424" y="654" width="66" height="34" fill="#89b6bc" data-trait="alt"/>
+<line x1="453" y1="671" x2="461" y2="671" stroke="#0a1521" stroke-width="1.5"/>
+<rect x="492" y="654" width="66" height="34" fill="#5195a0" data-trait="fat"/>
+<text x="525" y="676" font-size="15" fill="#0a1521" text-anchor="middle" font-weight="bold">−0.27</text>
+<line x1="731.375" y1="671" x2="794.375" y2="671" stroke="#142c41" stroke-width="2" class="interval"/>
+<line x1="731.375" y1="666.5" x2="731.375" y2="675.5" stroke="#142c41" stroke-width="1.65"/>
+<line x1="794.375" y1="666.5" x2="794.375" y2="675.5" stroke="#142c41" stroke-width="1.65"/>
+<circle cx="762.8750" cy="671" r="5.5" fill="#142c41" stroke="white" stroke-width="1.2"/>
+<text x="986" y="676" font-size="16" fill="#142c41" text-anchor="end" font-weight="bold">−0.21</text>
+<text x="1056" y="676" font-size="16" fill="#41586b" text-anchor="middle">(−0.33, −0.09)</text>
+</g>
+<line x1="22" y1="728" x2="1123" y2="728" stroke="#c6d2d9" stroke-width="1"/>
+<text x="22" y="759" font-size="16" fill="#142c41" text-anchor="start" font-weight="bold">Discovery β</text>
+<rect x="135" y="745" width="10" height="14" fill="#006678"/>
+<rect x="144" y="745" width="10" height="14" fill="#137182"/>
+<rect x="153" y="745" width="10" height="14" fill="#267c8b"/>
+<rect x="162" y="745" width="10" height="14" fill="#398895"/>
+<rect x="171" y="745" width="10" height="14" fill="#4d939e"/>
+<rect x="180" y="745" width="10" height="14" fill="#609ea8"/>
+<rect x="189" y="745" width="10" height="14" fill="#73a9b1"/>
+<rect x="198" y="745" width="10" height="14" fill="#86b5bb"/>
+<rect x="207" y="745" width="10" height="14" fill="#99c0c4"/>
+<rect x="216" y="745" width="10" height="14" fill="#accbce"/>
+<rect x="225" y="745" width="10" height="14" fill="#c0d6d7"/>
+<rect x="234" y="745" width="10" height="14" fill="#d3e2e1"/>
+<rect x="243" y="745" width="10" height="14" fill="#e6edea"/>
+<rect x="252" y="745" width="10" height="14" fill="#f9f8f4"/>
+<rect x="261" y="745" width="10" height="14" fill="#f4e9e4"/>
+<rect x="270" y="745" width="10" height="14" fill="#eedad4"/>
+<rect x="279" y="745" width="10" height="14" fill="#e9cbc4"/>
+<rect x="288" y="745" width="10" height="14" fill="#e3bbb3"/>
+<rect x="297" y="745" width="10" height="14" fill="#deaca3"/>
+<rect x="306" y="745" width="10" height="14" fill="#d99d93"/>
+<rect x="315" y="745" width="10" height="14" fill="#d38e83"/>
+<rect x="324" y="745" width="10" height="14" fill="#ce7f73"/>
+<rect x="333" y="745" width="10" height="14" fill="#c97063"/>
+<rect x="342" y="745" width="10" height="14" fill="#c36052"/>
+<rect x="351" y="745" width="10" height="14" fill="#be5142"/>
+<rect x="360" y="745" width="10" height="14" fill="#b84232"/>
+<rect x="369" y="745" width="10" height="14" fill="#b33322"/>
+<text x="135" y="779" font-size="15" fill="#41586b" text-anchor="middle">−0.40</text>
+<text x="256.5" y="779" font-size="15" fill="#41586b" text-anchor="middle">0</text>
+<text x="378" y="779" font-size="15" fill="#41586b" text-anchor="middle">0.40</text>
+<text x="418" y="759" font-size="15" fill="#142c41" text-anchor="start" font-weight="bold">Outline = replication trait</text>
+<text x="418" y="782" font-size="15" fill="#41586b" text-anchor="start">NM = not measured   ·   NE = not estimable</text>
+<text x="635" y="759" font-size="15" fill="#142c41" text-anchor="start">+ / −  = direction only</text>
+<text x="22" y="811" font-size="15" fill="#41586b" text-anchor="start">β = outcome SD per 1 SD higher feature. Pointwise 95% intervals. No significance filter.</text>
+<text x="1123" y="811" font-size="15" fill="#41586b" text-anchor="end" font-weight="bold">SYNTHETIC DATA</text>
+</svg>

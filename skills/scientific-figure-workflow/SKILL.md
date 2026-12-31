@@ -1,11 +1,21 @@
 ---
 name: scientific-figure-workflow
-description: Design, produce, or revise scientific figures from verified results. Use for a manuscript figure, workflow or mechanism diagram, graphical abstract, or review of an existing figure when the reader's claim, source data, visual encoding, and editable delivery must agree.
+description: Design, produce, or revise scientific figures from verified results. Use for a manuscript figure, multi-omics heatmap with aligned forest plot, workflow or mechanism diagram, graphical abstract, or review of a figure against its source.
 ---
 
 # Scientific Figure Workflow
 
 Start with the sentence the reader should be able to defend after seeing the figure. Identify the intended reader, publication width, deliverable, and source material. Follow the requested endpoint: a design-only request ends with a panel plan; a production request includes the source and the rendered figure.
+
+## Choose a template
+
+For a discovery matrix and a prespecified trait in an independent cohort, use [Omics Bridge](templates/omics-bridge/README.md) when both studies report comparable standardized linear coefficients and each has one known analysis N. [Preview the shared labels and intervals](templates/omics-bridge/preview.svg). For a visual demonstration, run this from the installed skill directory with a new output path.
+
+```sh
+python templates/omics-bridge/draw.py --out omics-bridge.svg
+```
+
+For a study, map approved summaries to the four documented tables and pass `--input` and both sample sizes with `--n`. Join by immutable feature and trait IDs before ordering. Show an explicit missing record for each unavailable result. Check the final row alignment against the source. Use `--layout labels-first --numbers` for detailed lookup. Use separate units, legends and appropriately labeled panels for different estimands. Never make a second cohort or a significance claim from a second display of the same results.
 
 ## Choose a panel and an evidence source
 

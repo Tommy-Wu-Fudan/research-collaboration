@@ -1,0 +1,7 @@
+id,label,domain
+glu,Glucose,Glycemia
+a1c,HbA1c,Glycemia
+hdl,HDL-C,Lipids
+tg,TG,Lipids
+alt,ALT,Liver
+fat,Liver fat,Liver

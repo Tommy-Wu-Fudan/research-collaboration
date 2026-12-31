@@ -41,6 +41,8 @@ For a figure, record the panel, source run and columns, supported claim, and edi
 
 For a forest plot, give the effect scale, comparison direction, reference and plotted range. Identify rows with clipped intervals, the full limits and which arrows were verified in the export. Explain missing estimates separately.
 
+For linked panels, give the feature and trait keys, cohort roles, actual denominators, outcome coding, effect units and display order. Identify the target column and test the join after reordering the source tables. Name the chosen layout, its alternative and any trade-off at publication width.
+
 For web delivery, identify the text alternative and any accompanying table. For an edited or optimized SVG, identify the reviewed copy, the final export and any changes to the linked title or description. Record the file comparison, embedding page inspection and assistive technology tests separately, including any information lost in transit.
 
 ## Scientific findings

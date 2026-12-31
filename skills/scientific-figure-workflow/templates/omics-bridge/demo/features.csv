@@ -1,0 +1,15 @@
+id,label,layer
+p1,Cytokine A,Proteins
+p2,Receptor B,Proteins
+p3,Enzyme C,Proteins
+p4,Transporter D,Proteins
+p5,Protease E,Proteins
+m1,Amino acid A,Metabolites
+m2,Bile acid B,Metabolites
+m3,Organic acid C,Metabolites
+m4,Indole D,Metabolites
+l1,Ceramide A,Lipids
+l2,Sterol B,Lipids
+l3,Ether lipid C,Lipids
+l4,Glycolipid D,Lipids
+l5,Fatty acid E,Lipids

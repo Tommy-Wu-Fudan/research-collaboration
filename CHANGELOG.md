@@ -1,5 +1,17 @@
 # Version notes
 
+## 1.4.0 · 2027-01-01
+
+### Follow one feature from discovery to replication
+
+[Omics Bridge](skills/scientific-figure-workflow/templates/omics-bridge/README.md) ships inside the scientific figure skill. It turns four summary tables into an editable SVG with layer and domain annotations, signed tiles, a framed trait and a row-aligned forest plot. The [design notes](skills/scientific-figure-workflow/templates/omics-bridge/DESIGN.md) compare two layouts, five papers and two plotting libraries. The example uses synthetic standardized coefficients. It does not estimate effects from participant data.
+
+- **Identity.** Two different input shapes were exercised, including a 14 × 6 example and an 8 × 5 stress test with long labels and an interior target. Shuffling both result tables kept each output unchanged. Missing pairs, duplicate keys and unknown IDs stop the export. Explicit missing states remain visible.
+- **Presentation.** We inspected full-width and reduced proofs, including simulations of grayscale, deuteranopia and protanopia. In the compact view, signs preserve direction when hues converge. For exact lookup, keep the numbers or provide the underlying table. Long names can force excessive downscaling. Use short labels with a key or split the figure.
+- **Editor.** Illustrator 30.8.2 retained a text edit and a point color change after saving and reopening AI and SVG copies. The 84 tiles, 13 points and 13 intervals were individually selectable. Its SVG export lost the linked name and description. Use the generated original for the web and recheck editor exports separately.
+
+Run `python -B -m unittest discover -s tests -v` at the repository root. The browser, R, Python plotting-library and Illustrator observations are separate checks.
+
 ## 1.3.0 · 2026-12-25
 
 ### Check both ends of a forest plot

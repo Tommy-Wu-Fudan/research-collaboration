@@ -28,6 +28,16 @@ For a manual install, copy the entire chosen folder from [skills](skills) into `
 
 ## Review a figure
 
+### Follow a signal across cohorts
+
+Which features have an estimate for the same trait in an independent cohort? **Omics Bridge** aligns a discovery heatmap, one shared feature label and a replication forest plot. Follow the framed liver fat column to the right. Bile acid B has a discovery estimate but no replication measurement. The missing row stays in view.
+
+![Synthetic profiles across 14 features and six traits. The liver fat estimate for transporter D is −0.28 in discovery and −0.23 in replication, with a 95% interval from −0.30 to −0.16.](skills/scientific-figure-workflow/templates/omics-bridge/preview.svg)
+
+[Run the installed template](skills/scientific-figure-workflow/templates/omics-bridge/README.md) · [Compare layouts and study five published figures](skills/scientific-figure-workflow/templates/omics-bridge/DESIGN.md)
+
+### Check the denominator
+
 A figure can be numerically correct and still answer the wrong question. The synthetic study below has two distinct denominators: **145/200** describes measurement coverage, while **11/145** describes events among paired participants. The coverage chart makes the first quantity visible and supplies the input table and plotting script for an independent check.
 
 ![Paired measurement coverage was 76.67% at Site A (92 of 120), 66.25% at Site B (53 of 80), and 72.50% overall (145 of 200).](examples/denominator-audit/coverage.svg)
